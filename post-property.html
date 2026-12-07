@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Post Property</title>
+
+   
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+
+   
+   <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="post">
+
+
+
+<header class="header">
+
+   <nav class="navbar nav-1">
+      <section class="flex">
+         <a href="home.html" class="logo"><i class="fas fa-house"></i>EstateHub</a>
+
+         <ul>
+            <li><a href="post-property.html">Post Property<i class="fas fa-paper-plane"></i></a></li>
+         </ul>
+      </section>
+   </nav>
+
+   <nav class="navbar nav-2">
+      <section class="flex">
+         <div id="menu-btn" class="fas fa-bars"></div>
+
+         <div class="menu">
+            <ul>
+               <li><a href="listings.html?offer=buy">Buy<i class="fas fa-angle-down"></i></a>
+                  <ul>
+                     <li><a href="listings.html?offer=buy&type=house">House</a></li>
+                     <li><a href="listings.html?offer=buy&type=villa">Villa</a></li>
+                     <li><a href="listings.html?offer=buy&type=bungalow">Bungalow</a></li>
+                     <li><a href="listings.html?offer=buy&type=flat">Flat</a></li>
+                     <li><a href="listings.html?offer=buy&type=shop">Shop</a></li>
+                     <li><a href="listings.html?offer=buy&status=ready%20to%20move">Ready To Move</a></li>
+                     <li><a href="listings.html?offer=buy&furnished=furnished">Furnished</a></li>
+                  </ul>
+               </li>
+               <li><a href="post-property.html">Sell<i class="fas fa-angle-down"></i></a>
+                  <ul>
+                     <li><a href="post-property.html">Post Property</a></li>
+                     <li><a href="dashboard.html">Dashboard</a></li>
+                  </ul>
+               </li>
+               <li><a href="listings.html?offer=rent">Rent<i class="fas fa-angle-down"></i></a>
+                  <ul>
+                     <li><a href="listings.html?offer=rent&type=house">House</a></li>
+                     <li><a href="listings.html?offer=rent&type=villa">Villa</a></li>
+                     <li><a href="listings.html?offer=rent&type=flat">Flat</a></li>
+                     <li><a href="listings.html?offer=rent&type=shop">Shop</a></li>
+                  </ul>
+               </li>
+               <li><a href="about.html">Help<i class="fas fa-angle-down"></i></a>
+                  <ul>
+                     <li><a href="about.html">About Us</a></li>
+                     <li><a href="contact.html">Contact Us</a></li>
+                     <li><a href="contact.html#faq">FAQ</a></li>
+                  </ul>
+               </li>
+            </ul>
+         </div>
+
+         <ul>
+            <li><a href="saved.html">Saved <i class="far fa-heart"></i></a></li>
+            <li><a href="login.html">Account <i class="fas fa-angle-down"></i></a>
+               <ul>
+                  <li><a href="login.html">Login</a></li>
+                  <li><a href="register.html">Register</a></li>
+               </ul>
+            </li>
+         </ul>
+      </section>
+   </nav>
+
+</header>
+
+
+
+<section class="form-container wide">
+   <form id="post-form">
+      <h3>Post Your Property</h3>
+      <div class="grid">
+         <div><p class="label">Property Title</p><input type="text" name="title" required maxlength="60" placeholder="E.g. Modern Villa" class="box"></div>
+         <div><p class="label">City</p><select name="city" required class="box" data-fill="cities" data-any="Select City"></select></div>
+         <div><p class="label">Area / Society</p><input type="text" name="area" required maxlength="60" placeholder="E.g. DHA Phase 5" class="box"></div>
+         <div><p class="label">Property Type</p><select name="type" required class="box">
+            <option value="house">House</option><option value="villa">Villa</option><option value="bungalow">Bungalow</option><option value="flat">Flat</option><option value="shop">Shop</option></select></div>
+         <div><p class="label">Offer Type</p><select name="offer" required class="box"><option value="sale">Sale</option><option value="resale">Resale</option><option value="rent">Rent</option></select></div>
+         <div><p class="label">Price (PKR) - Monthly For Rent</p><input type="number" name="price" required min="1000" max="2000000000" placeholder="E.g. 15000000" class="box"></div>
+         <div><p class="label">Bedrooms</p><select name="bhk" class="box"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option></select></div>
+         <div><p class="label">Bathrooms</p><select name="bath" class="box"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option></select></div>
+         <div><p class="label">Area (Sqft)</p><input type="number" name="sqft" required min="50" max="100000" placeholder="E.g. 2250" class="box"></div>
+         <div><p class="label">Status</p><select name="status" class="box"><option value="ready to move">Ready To Move</option><option value="under construction">Under Construction</option></select></div>
+         <div><p class="label">Furnished</p><select name="furnished" class="box"><option value="unfurnished">Unfurnished</option><option value="semi-furnished">Semi-Furnished</option><option value="furnished">Furnished</option></select></div>
+         <div><p class="label">Your Name</p><input type="text" name="owner" required maxlength="50" placeholder="Enter Your Name" class="box"></div>
+         <div><p class="label">Phone Number</p><input type="tel" name="phone" required pattern="03[0-9]{2}-?[0-9]{7}" placeholder="03XX-XXXXXXX" class="box"></div>
+      </div>
+      <p class="label">Description</p>
+      <textarea name="description" maxlength="1000" placeholder="Describe Your Property" class="box"></textarea>
+      <input type="submit" value="Post Property" name="post" class="btn">
+   </form>
+</section>
+
+
+<footer class="footer">
+
+   <section class="flex">
+
+      <div class="box">
+         <a href="tel:+923001234567"><i class="fas fa-phone"></i><span>+92 300 1234567</span></a>
+         <a href="tel:+924211234567"><i class="fas fa-phone"></i><span>+92 42 1234567</span></a>
+         <a href="mailto:info@estatehub.pk"><i class="fas fa-envelope"></i><span>info@estatehub.pk</span></a>
+         <a href="#"><i class="fas fa-map-marker-alt"></i><span>Pakistan</span></a>
+      </div>
+
+      <div class="box">
+         <a href="home.html"><span>Home</span></a>
+         <a href="about.html"><span>About</span></a>
+         <a href="contact.html"><span>Contact</span></a>
+         <a href="listings.html"><span>All Listings</span></a>
+         <a href="saved.html"><span>Saved Properties</span></a>
+      </div>
+
+      <div class="box">
+         <a href="#"><span>Facebook</span><i class="fab fa-facebook-f"></i></a>
+         <a href="#"><span>Twitter</span><i class="fab fa-twitter"></i></a>
+         <a href="#"><span>Linkedin</span><i class="fab fa-linkedin"></i></a>
+         <a href="#"><span>Instagram</span><i class="fab fa-instagram"></i></a>
+      </div>
+
+   </section>
+
+   <div class="credit">&copy; Copyright @ 2026 By <span>Miss. Web Designer</span> | All Rights Reserved!</div>
+
+</footer>
+
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
